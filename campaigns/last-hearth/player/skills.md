@@ -1,6 +1,6 @@
 ## Adept
-- Emotional attentiveness (17 ticks)
-- Social perception (10 cumulative ticks; newly Adept)
+- Emotional attentiveness (18 ticks)
+- Social perception (10 cumulative ticks)
 ## Novice
 - Household work (3 ticks)
 - Hospitality (8 ticks)
@@ -9,9 +9,7 @@
 - Combat and self-defence
 - Wilderness survival
 - Magic
-- Literacy (1 tick toward Novice)
+- Literacy (4 ticks toward Novice)
 - Arithmetic (0 ticks)
 
-S01 retrospective GM assessment of distinct successful non-trivial uses; routine repetition excluded. Emotional attentiveness: Bren, hunters, Edmund, Garran, Willem, Venn, Tessa, Gerard and Thomas interactions. Social perception: customer needs, wound concern, employment connections and negotiations. Household work: scarf hemming and coordinating duties. Hospitality: accommodating varied patrons and special needs. No S01 tier thresholds crossed.
-
-S02 through morning 29 Frostwane: emotional attentiveness +5 for distinct meaningful support of Willem, Harl and others; social perception +3 for practical recognition of exhaustion, securing medical assistance and employment networking; household work +1 for reciprocal chore coordination; hospitality +2 for accommodating physician and varied customer needs. Literacy +1 for guided copying of own name. Arithmetic instruction offered but not yet begun. Dancing recognized at Novice from player-established childhood education, not newly acquired. Social perception crosses Novice to Adept at 10 cumulative ticks. Thresholds cumulative per rules examples; next Master threshold 20 plus narratively earned moment. Routine repetition excluded. Retrospective reconciliation complete through morning 29th; do not double count pending chronicle notes.
+S01 retrospective assessment: distinct meaningful emotional support, social perception, household coordination and hospitality; routine repetition excluded. S02 through morning29th: emotional +5, social +3, household +1, hospitality +2, literacy +1; social crossed Adept. Through afternoon1 Deepwinter: emotional +1 for Roderic companionship, literacy +3 for second guided lesson and two days independent practice including teaching Tessa. No other ticks. Thresholds cumulative 5 Novice,10 Adept,20 Master plus earned moment. Reconciled through current scene.
