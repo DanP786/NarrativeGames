@@ -1,13 +1,22 @@
-- Mistress Odran | alive | Copper Lantern | Neutral | S01 settling accounts, conditional outings permitted
-- Tessa | alive | Copper Lantern | Friendly | S01 closing chores, reciprocal cover due28th
+- Mistress Odran | alive | Copper Lantern | Neutral | S02 revoked outings, recognizes Lucel teaching, settling accounts11th
+- Tessa | alive | Copper Lantern | Friendly | S02 closest confidante, comforts Lucel and Elin
 - Bren | alive | Dunreach | Friendly | S01 widowed cooper, considering winter stay with daughter
-- Willem | alive | Dunreach inn | Friendly | S01 caring for Roderic
-- Roderic (scarred-hunter.md) | wounded | Dunreach inn | Neutral | S01 fever, surgeon review27th
-- Harl (older-hunter.md) | alive | Dunreach inn | Neutral | S01 caring for Roderic, seeking work
-- Edmund Vale | alive | Dunreach | Friendly | S01 merchant, afternoon outing with Lucel
+- Willem | alive | southern caravan | Friendly | S02 departed10th, affectionate farewell, correspondence promised
+- Roderic (scarred-hunter.md) | wounded, recovering | southern caravan | Friendly | S02 departed10th, gifted woodland book and address
+- Harl (older-hunter.md) | alive | southern caravan | Friendly | S02 departed10th, grateful for nursing and timber job
+- Edmund Vale | alive | southern caravan | Friendly | S02 mutual love, departed10th, solicitor and letters planned
 - Garran | alive | Dunreach | Neutral | S01 wagon hauler, apprenticeship concern
 - Alistair Venn | alive | Dunreach area | Friendly | S01 widowed horse dealer, visiting breeder
 - Aldren | alive | Dunreach | Neutral | S01 mercenary seeking escort work
 - Corvin | alive | Dunreach | Neutral | S01 mercenary seeking escort work
-- Gerard | alive | Dunreach | Friendly | S01 joiner, intends inquire about escorts27th
+- Gerard | alive | Dunreach | Friendly | S02 timber escort completed
 - Thomas | alive | Dunreach | Friendly | S01 warehouse clerk, intends courtship and rabbit drawing
+- Matthias | alive | Dunreach last known | Friendly | S02 physician, herb identification pending
+- Martin | alive | Alderwick merchant, current whereabouts unknown | Friendly | S02 correspondence offered
+- Oswin | alive | Dunreach western gate | Hostile | S02 assault and subsequent booking; Odran unaware
+- Bertram | alive | Dunreach | Neutral | S02 booking8th
+- Elin | alive | Copper Lantern | Friendly | S02 trainee, two successful bookings10th
+- Mayor Harcourt | alive | Dunreach | Wary | S02 Elin first customer9th
+- Philip Marlow | alive | Dunreach last known | Neutral | S02 candle merchant, Elin customer
+- Robert | alive | Dunreach last known | Neutral | S02 leatherworker, Elin customer
+- Cedric Rowe | alive | Dunreach western stables | Friendly | S02 overnight10th, riding lesson offered11th
