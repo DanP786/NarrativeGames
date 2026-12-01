@@ -1,16 +1,16 @@
 ## Master
-- Emotional attentiveness (24 cumulative ticks; earned milestone: sustained care of Roderic and compassionate mentoring of Elin after her difficult first appointment)
+- Emotional attentiveness (24 cumulative ticks; earned milestone: sustained care of Roderic and compassionate mentoring of Elin)
 ## Adept
 - Social perception (16 cumulative ticks)
 - Hospitality (14 cumulative ticks)
-- Literacy (12 cumulative ticks; earned independent composition and reading of personal letters)
+- Literacy (15 cumulative ticks; familiar everyday language, independent personal letters; complex legal texts remain difficult)
 ## Novice
 - Household work (4 ticks)
 - Dancing (0 ticks; established childhood training)
+- Wilderness survival and hunting (9 ticks; Willem basics, Aldric map and orientation lessons, caravan tracking and hunting instruction)
+- Arithmetic (8 ticks; Aldric coin grouping, numerals, change, journey calculations; caravan practice)
+- Horsemanship (5 ticks; Aldric supervised riding and horse care, caravan practice)
+- Swordsmanship (5 ticks; supervised wooden practice sword fundamentals over caravan journey; no real combat experience)
 ## Untrained / developing
-- Wilderness survival (1 tick; Willem's basic tracks and orientation lesson)
-- Arithmetic (0 ticks)
-- Combat and self-defence
 - Magic
-
-Reconciled through late afternoon 15 Deepwinter 417. Since evening10th: emotional +2 for continued mentoring and consideration of others; social +3 for sensitive legal conversations and navigating customer interactions; hospitality +2 for adapting to customers and exceptional solstice workload; literacy +1 Walter's lesson. Routine repetition excluded. Literacy Adept in familiar everyday language, still struggles with unfamiliar vocabulary and complex legal texts, as demonstrated during supervised inspection15th. Arithmetic remains untrained. Thresholds cumulative 5 Novice, 10 Adept, 20 Master plus earned moment.
+Reconciled through 18 Snowfall 418 caravan training montage. Routine repetition excluded. Thresholds 5 Novice, 10 Adept, 20 Master plus earned moment.
