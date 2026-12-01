@@ -1,5 +1,4 @@
-Date: 11 Deepwinter, year 417 of the March Reckoning.
-Season: early winter, snow.
-Time: morning after breakfast, before laundry.
-Location: Copper Lantern common room, Dunreach.
-Odran calls Lucel and Elin to settle 10th earnings. Cedric Rowe at western stables this afternoon, riding lesson offered conditional permission; Lucel outings revoked indefinitely except assigned errands. Edmund and hunters departed morning10th southward, Roderic recovering. Edmund home journey roughly fortnight favorable or three weeks winter; letters and legal consultation expected only after arrival. Solstice in a few days, Lantern open two days straight, exact date not established. Matthias herb identification pending. Winter supply wagon arrival unconfirmed.
+# March Reckoning
+Twelve months of thirty days each; 360-day year. Year changes on 1 Snowfall. Player approved calendar: 1 Snowfall (winter), 2 Icewane (winter), 3 Thawrise (spring), 4 Rainmoot (spring), 5 Bloomtide (spring), 6 Suncrest (summer), 7 Highsun (summer), 8 Goldfield (summer), 9 Harvest (autumn), 10 Leafwane (autumn), 11 Frostwane (autumn/early winter), 12 Deepwinter (winter). Winter solstice 14 Deepwinter; summer solstice 14 Suncrest.
+
+Current date: 26 Deepwinter 417, evening, Silver Hart inn, Harrowford. Dunreach overrun night23rd; Lucel escaped with Aldric, arrived Harrowford26th. Employment with Merrick & Sons begins27th, departure29th, expected Southmere arrival 23–27 Snowfall 418 (approximate). Letter to Edmund written26th, planned dispatch27th, estimates arrival around25 Snowfall; estimated delivery16–20 Snowfall, not guaranteed. Edmund and hunters departed Dunreach10 Deepwinter, estimated journey14–21 days; actual arrival not yet established. Parallel scenes must preserve Lucel's ignorance of events she has not witnessed. Other character and scene records await reconciliation.
