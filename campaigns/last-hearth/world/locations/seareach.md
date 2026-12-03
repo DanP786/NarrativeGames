@@ -1,0 +1,2 @@
+# Seareach
+Coastal town visited by Edmund previously; Lucel first arrives Thursday17 Thawrise418 late afternoon after comfortable day's carriage journey from Southmere. Rolling coastal hills overlook blue-grey bay, white sails, pale stone buildings descending to bustling harbour, rocky headland, gulls and salty air. Edmund remembers a confectioner selling lemon ice, current status unknown. Lodging and exact local geography not yet established.
