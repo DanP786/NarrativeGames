@@ -1,0 +1,2 @@
+# Elin
+19 Ashcombe, golden-brown hair pale blue eyes. Father died autumn, brother inherited farm, no room with wife; sought inn and bakery work. Free worker at Lantern, no signed agreement remembered. Wants cottage orchard hens, market eggs preserves, security before marriage. Some literacy from father. Lucel mentored her through distressing first appointment and successful subsequent bookings; Tessa supportive. Last seen holding Tessa's hand fleeing Dunreach23 Deepwinter; fate unknown. No knowledge of Lucel's escape.
