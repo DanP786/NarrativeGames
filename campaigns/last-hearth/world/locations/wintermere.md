@@ -1,0 +1,2 @@
+# Wintermere
+Northern ancestral seat of House Asterfell overlooking a partially frozen lake amid pine forest. Grey stone towers, pale blue and silver banner seven-point snowflake above five-petalled flower. Diminished household, unused wings, reduced servants and estates. Morning room and library with private genealogies. House retains royal sorcerous charter. Lord Edric heads household, mother Maerwynn and sister Isabet resident. Unvisited by Lucel.

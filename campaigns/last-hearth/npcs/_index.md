@@ -22,3 +22,6 @@
 - Benjamin Hartley | alive | Southmere | customer, invitation declined
 - Bren, Garran, Alistair Venn, Aldren, mercenary Corvin, Gerard, Thomas clerk, Matthias, Oswin, Bertram, Mayor Harcourt, Philip Marlow, Robert, Cedric Rowe, Laurence Fenwick, Walter, Julian | whereabouts/status not updated since Dunreach encounters; individual files retained
 - Martin | Alderwick merchant | correspondence offered, current whereabouts unknown
+- Lady Maerwynn Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
+- Lord Edric Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
+- Lady Isabet Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
