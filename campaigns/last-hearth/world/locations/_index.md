@@ -1,2 +1,13 @@
-- Dunreach | fortified frontier town
-- Copper Lantern | brothel, Lucel's home and workplace
+- Dunreach | fortified frontier town, overrun23 Deepwinter417
+- Copper Lantern | former home, fate unknown
+- Harrowford | fortified bridge town, caravan departure
+- Southmere | southern river city, current residence
+- Edmund's house | two-storey brick home, walled garden
+- Vale countinghouse | green shutters, cloth warehouse
+- Fletcher's shop | Weaver Street, employment
+- Bellamy's | dressmaker
+- Southmere Collegium | Scholars Lane, tuition
+- Copper Kettle | inn, Willem reunion
+- Golden Lion | Merrick caravan lodging on arrival
+- Wintermere | northern Asterfell seat, unvisited
+- Seareach | coastal destination, planned spring trip

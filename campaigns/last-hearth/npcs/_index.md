@@ -1,22 +1,24 @@
-- Mistress Odran | alive | Copper Lantern | Neutral | S02 revoked outings, recognizes Lucel teaching, settling accounts11th
-- Tessa | alive | Copper Lantern | Friendly | S02 closest confidante, comforts Lucel and Elin
-- Bren | alive | Dunreach | Friendly | S01 widowed cooper, considering winter stay with daughter
-- Willem | alive | southern caravan | Friendly | S02 departed10th, affectionate farewell, correspondence promised
-- Roderic (scarred-hunter.md) | wounded, recovering | southern caravan | Friendly | S02 departed10th, gifted woodland book and address
-- Harl (older-hunter.md) | alive | southern caravan | Friendly | S02 departed10th, grateful for nursing and timber job
-- Edmund Vale | alive | southern caravan | Friendly | S02 mutual love, departed10th, solicitor and letters planned
-- Garran | alive | Dunreach | Neutral | S01 wagon hauler, apprenticeship concern
-- Alistair Venn | alive | Dunreach area | Friendly | S01 widowed horse dealer, visiting breeder
-- Aldren | alive | Dunreach | Neutral | S01 mercenary seeking escort work
-- Corvin | alive | Dunreach | Neutral | S01 mercenary seeking escort work
-- Gerard | alive | Dunreach | Friendly | S02 timber escort completed
-- Thomas | alive | Dunreach | Friendly | S01 warehouse clerk, intends courtship and rabbit drawing
-- Matthias | alive | Dunreach last known | Friendly | S02 physician, herb identification pending
-- Martin | alive | Alderwick merchant, current whereabouts unknown | Friendly | S02 correspondence offered
-- Oswin | alive | Dunreach western gate | Hostile | S02 assault and subsequent booking; Odran unaware
-- Bertram | alive | Dunreach | Neutral | S02 booking8th
-- Elin | alive | Copper Lantern | Friendly | S02 trainee, two successful bookings10th
-- Mayor Harcourt | alive | Dunreach | Wary | S02 Elin first customer9th
-- Philip Marlow | alive | Dunreach last known | Neutral | S02 candle merchant, Elin customer
-- Robert | alive | Dunreach last known | Neutral | S02 leatherworker, Elin customer
-- Cedric Rowe | alive | Dunreach western stables | Friendly | S02 overnight10th, riding lesson offered11th
+- Edmund Vale | alive | Southmere | sweetheart, exclusive courtship, no engagement
+- Willem | alive | Southmere | lifelong friend, lingering affection, group hunt proposed
+- Roderic | alive recovered | Southmere | friend, group hunt proposed
+- Harl | alive | Southmere | hunter, smaller contracts
+- Mistress Odran | unknown | Dunreach last seen | former proprietor
+- Tessa | unknown | Dunreach last seen | closest childhood friend
+- Elin | unknown | Dunreach last seen | mentee
+- Aldric Voss | alive last seen Harrowford | hunter, helped escape
+- Rowan Ashford | alive | Southmere last seen | escort, courtship offered, confidentiality
+- Merrick and Agnes | alive | Southmere last seen | former caravan employers/friends
+- Mrs Vale | alive | Southmere | cautious welcome
+- Margaret | alive | Southmere | Edmund's sister, friendly; sons Henry7 Thomas4
+- Mrs Henshaw | alive | Edmund home | housekeeper
+- Bernard Ellis and Arthur | alive | Vale countinghouse | staff
+- Eleanor Whitcombe | alive | Southmere | independent solicitor
+- Harwood | alive | Southmere | physician
+- Master Corvin of House Veyr | alive | Collegium | frost tutor
+- Adrian Blackwood | alive | Southmere | new acquaintance, calling card
+- Fletcher and Mrs Carter | alive | Weaver Street | employer and sewing mentor
+- Mrs Bellamy | alive | Southmere | dressmaker
+- Clara Ashbourne | alive | Southmere | disappointed prospective match
+- Benjamin Hartley | alive | Southmere | customer, invitation declined
+- Bren, Garran, Alistair Venn, Aldren, mercenary Corvin, Gerard, Thomas clerk, Matthias, Oswin, Bertram, Mayor Harcourt, Philip Marlow, Robert, Cedric Rowe, Laurence Fenwick, Walter, Julian | whereabouts/status not updated since Dunreach encounters; individual files retained
+- Martin | Alderwick merchant | correspondence offered, current whereabouts unknown
