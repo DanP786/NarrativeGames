@@ -13,5 +13,5 @@
 - Swordsmanship (5 ticks; supervised wooden practice sword fundamentals over caravan journey; no real combat experience)
 ## Untrained / developing
 - Archery (1 tick; first rabbit shot missed, two practice stump hits)
-- Magic — frost sorcery (1 tick; involuntary manifestation 20 Snowfall, first deliberate minor cooling under Corvin supervision 27 Snowfall; no reliable ice shaping or combat casting)
-Reconciled through 21 Icewane 418. Routine repetition excluded. Thresholds 5 Novice, 10 Adept, 20 Master plus earned moment. Other rollups pending.
+- Magic — frost sorcery (2 ticks; involuntary manifestation 20 Snowfall, first deliberate minor cooling under Corvin supervision 27 Snowfall; +1 first formal lesson25 Icewane deliberately cooled water and stopped on instruction; no reliable ice shaping or combat casting)
+Reconciled through 26 Icewane 418. Routine repetition excluded. Thresholds 5 Novice, 10 Adept, 20 Master plus earned moment. Other rollups pending.
