@@ -7,7 +7,7 @@
 - Elin | unknown | Dunreach last seen | mentee
 - Aldric Voss | alive last seen Harrowford | hunter, helped escape
 - Rowan Ashford | alive | Southmere last seen | escort, courtship offered, confidentiality
-- Merrick and Agnes | alive | Southmere last seen | former caravan employers/friends
+- Merrick and Agnes | alive | Southmere | former caravan employers/friends
 - Mrs Vale | alive | Southmere | cautious welcome
 - Margaret | alive | Southmere | Edmund's sister, friendly; sons Henry7 Thomas4
 - Mrs Henshaw | alive | Edmund home | housekeeper
@@ -25,3 +25,5 @@
 - Lady Maerwynn Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
 - Lord Edric Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
 - Lady Isabet Asterfell | alive | Wintermere | Neutral, never met Lucel | S04 cutaway 23 Icewane
+- Gareth Asterfell | alive | Alderwick | GM-only biological father, unknown to Lucel | S04 cutaway 12 Thawrise
+- Eleanor Asterfell | alive | Alderwick | Gareth's wife, unaware of Layla; distinct from Eleanor Whitcombe
