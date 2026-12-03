@@ -11,3 +11,4 @@
 - Golden Lion | Merrick caravan lodging on arrival
 - Wintermere | northern Asterfell seat, unvisited
 - Seareach | coastal destination, planned spring trip
+- Alderwick | inland river market town northeast of Southmere, Gareth and Martin reside or have addresses here, 4–6 days from Southmere
