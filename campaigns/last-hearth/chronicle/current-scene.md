@@ -8,3 +8,4 @@ Lucel says no House she knows of, doesn't stop learning. Mrs Ashbourne interest 
 Lucel says studying a few weeks, only begun. Clara restrained courtesy, mother mentions seamstress work. Musicians begin first dance, Clara asks Edmund whether dancing, he confirms warmly looking at Lucel.
 Lucel accepts Edmund's first dance with grin and affection. He escorts her to floor, bows and begins familiar steps, competent attentive partner. Dance ongoing, no skill tick yet, no cash change.
 Lucel teasingly insists he share his past if he wants future together. Edmund laughs, admits childhood mischief and Margaret's complicity, sincerely wants her to know him beyond respectable merchant persona. Dance ongoing.
+Lucel teases about dignity and seriousness. Edmund recounts childhood desire to join father's business, imaginary ledger and Margaret's unpaid fictitious purchases. Affectionate banter during dance; no cash change.
