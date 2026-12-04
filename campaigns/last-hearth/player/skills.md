@@ -1,17 +1,17 @@
 ## Master
-- Emotional attentiveness (24 cumulative ticks; earned milestone: sustained care of Roderic and compassionate mentoring of Elin)
+- Emotional attentiveness (25 cumulative ticks; earned milestone sustained care of Roderic and compassionate mentoring of Elin; +1 Brackenmere reunion, nonjudgmental support and independent emergency security)
 ## Adept
-- Social perception (18 cumulative ticks; +1 discerning customer needs and commercial intentions)
-- Hospitality (17 cumulative ticks; +2 successful retail recommendations earning commission)
-- Literacy (19 cumulative ticks; +2 sustained evening reading and increasing fluency; complex legal texts remain difficult)
+- Literacy (21 cumulative ticks; +2 correspondence, continued reading and Wintermere study; mastery milestone pending, complex legal texts remain difficult)
+- Social perception (19 cumulative ticks; +1 discerning Odran's possible commercial motivations)
+- Hospitality (19 cumulative ticks; +2 household and wedding reception planning)
+- Household work (15 cumulative ticks; +5 training, provisions, menus, expenditure and wedding arrangements; sewing remains within this skill)
+- Arithmetic (14 cumulative ticks; +3 practical household budgeting and debt comprehension)
+- Magic — frost sorcery (11 cumulative ticks; +6 formal lessons with Corvin after 17 Thawrise, Adept threshold crossed; reliable minor cooling and sustained even frost; no reliable substantial ice shaping or combat casting)
 - Wilderness survival and hunting (10 ticks; independent rabbit and fox track recognition on 19 Snowfall; no successful hunt yet)
-- Arithmetic (11 ticks; +2 practical sales arithmetic and evening practice)
-- Household work (10 ticks; +1 improved independent alterations during two-week montage, sewing remains within this skill)
 ## Novice
-- Dancing (0 ticks; established childhood training)
-- Horsemanship (7 ticks; +2 several recreational rides with Edmund)
+- Horsemanship (7 ticks; recreational rides with Edmund)
 - Swordsmanship (5 ticks; supervised wooden practice sword fundamentals over caravan journey; no real combat experience)
-- Magic — frost sorcery (5 ticks; involuntary manifestation 20 Snowfall, first deliberate minor cooling under Corvin supervision 27 Snowfall; first formal lesson25 Icewane deliberately cooled water and stopped on instruction; +2 lessons2 and9 Thawrise producing thin uneven frost on metal under supervision; +1 lesson16 Thawrise more consistent controlled frost, Novice threshold; no reliable ice shaping or combat casting)
+- Dancing (1 tick; established childhood training, +1 wedding reception experience)
 ## Untrained / developing
 - Archery (1 tick; first rabbit shot missed, two practice stump hits)
-Reconciled through 17 Thawrise418. Routine repetition excluded. Thresholds 5 Novice, 10 Adept, 20 Master plus earned moment.
+Reconciled through 7 Highsun418, Wintermere arrival. Includes proposed gains through 30 Bloomtide recorded in current-scene plus subsequent wedding, travel and Brackenmere gains. Routine repetition excluded. Thresholds 5 Novice, 10 Adept, 20 Master plus earned moment.
