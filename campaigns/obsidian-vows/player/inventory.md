@@ -1,0 +1,1 @@
+Wedding attire and ceremonial jewelry. Other possessions to establish when relevant.

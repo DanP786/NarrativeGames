@@ -1,0 +1,1 @@
+Royal palace sanctuary, living black blossoms overhead, dusk light through open arches, ancient altar of black stone. Court assembled for treaty wedding. Binding vows must be spoken by each spouse; no automatic access to thoughts or compelled affection.

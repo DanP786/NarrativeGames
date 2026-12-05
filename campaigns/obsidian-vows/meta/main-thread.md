@@ -1,0 +1,1 @@
+Status: sketch. Nysil seeks to fulfill her duty through a marriage that holds the kingdom together. Vaelith hates her for betraying a confidence used as treaty leverage, and for the loss of his intended marriage to a woman he genuinely loves. Can duty coexist with personal loyalty and freely earned trust? Romance uncertain; rival factions independent.

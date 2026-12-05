@@ -1,0 +1,1 @@
+- Chapel of Thorns | royal palace | ancient wedding sanctuary beneath living black blossoms

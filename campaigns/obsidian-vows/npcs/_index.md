@@ -1,0 +1,3 @@
+- Vaelith Nightborne | alive | Chapel of Thorns | Hostile | S01 wedding
+- Lady Ilyrienne Veyl | alive | Chapel of Thorns | Wary | S01 wedding; former intended
+- High celebrant | alive | Chapel of Thorns | Neutral | S01 wedding

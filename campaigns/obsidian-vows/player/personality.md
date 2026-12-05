@@ -1,0 +1,1 @@
+Sly, teasing; trained to observe rather than connect. Duskmere reputation for espionage and venom. Vaelith regards her as a traitor.

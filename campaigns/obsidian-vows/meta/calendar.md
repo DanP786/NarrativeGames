@@ -1,0 +1,5 @@
+- Date: 1st night of the Blackbloom, Year 912 of the Obsidian Crown (GM-created calendar)
+- Season: autumn
+- Time: dusk
+- Location: royal palace, Chapel of Thorns
+- Upcoming: wedding vows, feast

@@ -1,0 +1,1 @@
+Nysil Duskmere, a trained Fae assassin, is to wed Crown Prince Vaelith Nightborne under a treaty securing the Obsidian Kingdom. He genuinely hates her.

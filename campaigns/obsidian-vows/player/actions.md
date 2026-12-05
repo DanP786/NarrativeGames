@@ -1,0 +1,1 @@
+Pre-campaign: revealed Vaelith's confidence to House Duskmere; information used as leverage for treaty concessions.

@@ -1,0 +1,1 @@
+S01 T00 — Chapel of Thorns, dusk. Vaelith stands beside Nysil at the altar; Ilyrienne wears silver among the front ranks. Celebrant asks Nysil to speak her vow first. Vaelith quietly says, 'You have always had a talent for keeping promises to your house.' Nysil has not yet responded.
