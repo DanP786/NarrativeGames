@@ -1,3 +1,5 @@
-- Vaelith Nightborne | alive | Chapel of Thorns | Hostile | S01 wedding
-- Lady Ilyrienne Veyl | alive | Chapel of Thorns | Wary | S01 wedding; former intended
+- Vaelith Nightborne | alive | Banquet hall | Hostile | S01 wedding
+- Lady Ilyrienne Veyl | alive | Palace | Wary | S01 wedding; former intended
 - High celebrant | alive | Chapel of Thorns | Neutral | S01 wedding
+- King Malachar Nightborne | alive | Banquet hall | Neutral | S01 feast
+- Queen Seraphine Nightborne | alive | Banquet hall | Neutral | S01 feast
