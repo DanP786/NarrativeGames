@@ -1,5 +1,17 @@
-- Vaelith Nightborne | alive | Banquet hall | Hostile | S01 wedding
-- Lady Ilyrienne Veyl | alive | Palace | Wary | S01 wedding; former intended
+- Vaelith Nightborne | alive | Duskmere vault | Neutral | S01 conditional trust, joint investigation
+- Lady Ilyrienne Veyl | alive | Palace last known | Wary | S01 wedding
 - High celebrant | alive | Chapel of Thorns | Neutral | S01 wedding
-- King Malachar Nightborne | alive | Banquet hall | Neutral | S01 feast
-- Queen Seraphine Nightborne | alive | Banquet hall | Neutral | S01 feast
+- King Malachar Nightborne | alive | Palace | Neutral | S01 authorized investigation; raven sent
+- Queen Seraphine Nightborne | alive | Palace | Neutral | S01 nursery tale
+- Lord Veyran Duskmere | alive | Duskmere estate | Wary | S01 council
+- Lady Duskmere | alive | Duskmere estate | Hostile | S01 disowned Nysil
+- Lord Tharion | alive | Duskmere estate | Wary | S01 left vault
+- Drastar | alive | Duskmere estate | Neutral | S01 arrival
+- Lord Malerk | alive | Duskmere estate | Wary | S01 council
+- Lord Standum | alive | Duskmere estate | Hostile | S01 council
+- Aevyra | alive | subterranean garden | Friendly | S01 captive
+- Aelthira of the Briar | alive | eastern garden | Hostile | S01 bargain refused
+- Maelrath of the Hollow | alive | otherworldly domain | Neutral | S01 summoned, withdrew
+- Cupbearer | alive last known | palace custody | Neutral | S01 binding release claimed, unverified
+- Royal archivist | alive | palace | Neutral | S01 archive copies
+- Senguine Duskmere | alive last known | Sanguivyre | Wary | mentioned only

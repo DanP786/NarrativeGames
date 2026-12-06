@@ -1,1 +1,6 @@
 - Chapel of Thorns | royal palace | ancient wedding sanctuary beneath living black blossoms
+- Royal palace | Obsidian capital | royal apartments, archives, prisoner custody
+- Duskmere ancestral estate | full day's ride from palace | mountain manor, black roses, council chamber, western guest suite, eastern tower
+- Eastern garden | Duskmere estate | forbidden, secret passage from western suite, pavilion and composite ward
+- Subterranean garden | beneath eastern pavilion | Aelthira's domain, Aevyra bound to silver-barked tree
+- Ancestral vault | beneath manor | silver door, black tablet in reliquary, currently locked with couple inside

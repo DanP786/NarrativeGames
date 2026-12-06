@@ -1,10 +1,11 @@
 ## Adept
-- Poisons and Venomweaving (0 ticks)
-- Stealth and infiltration (0 ticks)
+- Poisons and Venomweaving (7 ticks) — wedding detection, binding extraction, ward recognition, love potion identification and antidote, vault ink residue
+- Stealth and infiltration (2 ticks) — secret garden expedition and return
 ## Novice
 - Dagger combat (0 ticks)
-- Espionage and observation (0 ticks)
-- Concealment and deception (0 ticks)
+- Espionage and observation (4 ticks) — prisoner, council and reliquary discoveries
+- Concealment and deception (3 ticks) — selective disclosure and concealed expedition
 ## Notable Untrained
 - Unarmed combat
-- Diplomacy and conversation
+- Diplomacy and conversation (2 ticks) — council arguments
+Ticks reconstructed conservatively from session 01 successes; no tier changes.

@@ -1,5 +1,5 @@
-- Date: 1st night of the Blackbloom, Year 912 of the Obsidian Crown (GM-created calendar)
+- Date: 4th Blackbloom, Year 912 of the Obsidian Crown
 - Season: autumn
-- Time: dusk
-- Location: royal palace, Chapel of Thorns
-- Upcoming: wedding vows, feast
+- Time: morning
+- Location: sealed ancestral vault, Duskmere estate
+- Upcoming: escape vault; reach eastern garden; Nysil may invite Maelrath to intervene; royal response to raven pending.

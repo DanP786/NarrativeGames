@@ -1,1 +1,1 @@
-Sly, teasing; trained to observe rather than connect. Duskmere reputation for espionage and venom. Vaelith regards her as a traitor.
+Sly, teasing; trained to observe rather than connect. Duskmere reputation for espionage and venom. Vaelith now sees competent, honourable ally with unresolved betrayal; mother sees disobedient daughter and has disowned her. Council witnessed loyalty to husband and challenge to information restrictions. Private nightmares and desire for freedom not generally known.
