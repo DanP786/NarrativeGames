@@ -1,5 +1,5 @@
 ## Adept
-- Poisons and Venomweaving (7 ticks) — wedding detection, binding extraction, ward recognition, love potion identification and antidote, vault ink residue
+- Poisons and Venomweaving (8 ticks) — wedding detection, binding extraction, ward recognition, love potion identification and antidote, vault ink residue, partial silver vault ward corruption
 - Stealth and infiltration (2 ticks) — secret garden expedition and return
 ## Novice
 - Dagger combat (0 ticks)
