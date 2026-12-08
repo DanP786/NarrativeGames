@@ -1,5 +1,5 @@
-- Date: 4th Blackbloom, Year 912 of the Obsidian Crown
+- Date: after 6th Blackbloom, Year 912 of the Obsidian Crown; exact day unresolved after intervening week and recovery skips
 - Season: autumn
-- Time: morning
-- Location: sealed ancestral vault, Duskmere estate
-- Upcoming: escape vault; reach eastern garden; Nysil may invite Maelrath to intervene; royal response to raven pending.
+- Time: afternoon, day after trials
+- Location: royal palace, marital chambers
+- Upcoming: supper with Vaelith; Senguin sentencing pending consultation with Follom; Lady Duskmere execution not established; possible private confrontation with Drak; second wedding not scheduled.

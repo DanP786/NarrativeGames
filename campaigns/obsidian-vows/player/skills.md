@@ -1,11 +1,11 @@
 ## Adept
-- Poisons and Venomweaving (8 ticks) — wedding detection, binding extraction, ward recognition, love potion identification and antidote, vault ink residue, partial silver vault ward corruption
+- Poisons and Venomweaving (12 ticks) — previous 8; climactic severing of garden hold and identification of second poisoning antidote; current magical output diminished, recovery uncertain
 - Stealth and infiltration (2 ticks) — secret garden expedition and return
 ## Novice
-- Dagger combat (0 ticks)
-- Espionage and observation (4 ticks) — prisoner, council and reliquary discoveries
+- Dagger combat (2 ticks) — cutting garden roots and practice-yard demonstration
+- Espionage and observation (5 ticks) — previous 4 plus court influence assessment
 - Concealment and deception (3 ticks) — selective disclosure and concealed expedition
 ## Notable Untrained
 - Unarmed combat
 - Diplomacy and conversation (2 ticks) — council arguments
-Ticks reconstructed conservatively from session 01 successes; no tier changes.
+Ticks reconstructed conservatively; no tier changes.

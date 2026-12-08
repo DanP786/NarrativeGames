@@ -1,17 +1,24 @@
-- Vaelith Nightborne | alive | Duskmere vault | Neutral | S01 conditional trust, joint investigation
-- Lady Ilyrienne Veyl | alive | Palace last known | Wary | S01 wedding
+- Vaelith Nightborne | alive | Palace | Loyal | S02 chosen exclusive marriage, luncheon
+- Lady Ilyrienne Veyl | alive | Palace | Wary | S02 questioned marriage sincerity
 - High celebrant | alive | Chapel of Thorns | Neutral | S01 wedding
-- King Malachar Nightborne | alive | Palace | Neutral | S01 authorized investigation; raven sent
-- Queen Seraphine Nightborne | alive | Palace | Neutral | S01 nursery tale
-- Lord Veyran Duskmere | alive | Duskmere estate | Wary | S01 council
-- Lady Duskmere | alive | Duskmere estate | Hostile | S01 disowned Nysil
-- Lord Tharion | alive | Duskmere estate | Wary | S01 left vault
-- Drastar | alive | Duskmere estate | Neutral | S01 arrival
-- Lord Malerk | alive | Duskmere estate | Wary | S01 council
-- Lord Standum | alive | Duskmere estate | Hostile | S01 council
-- Aevyra | alive | subterranean garden | Friendly | S01 captive
-- Aelthira of the Briar | alive | eastern garden | Hostile | S01 bargain refused
-- Maelrath of the Hollow | alive | otherworldly domain | Neutral | S01 summoned, withdrew
+- King Malachar Nightborne | alive | Palace | Friendly | S02 trials
+- Queen Seraphine Nightborne | alive | Palace | Friendly | S02 marriage and protection discussions
+- Lord Veyran Duskmere | alive last known | Duskmere estate | Wary | S01 council
+- Lady Duskmere | alive last known | Palace custody | Hostile | S02 death sentence, execution unconfirmed
+- Lord Tharion | alive last known | Duskmere estate | Wary | S01 left vault
+- Drastar | alive | Duskmere estate last known | Neutral | S01 arrival
+- Lord Malerk | alive | Duskmere estate last known | Wary | S01 council
+- Lord Standum | alive | Duskmere estate last known | Hostile | S01 council
+- Aevyra | alive | Palace | Friendly | S02 freed, testified
+- Aelthira of the Briar | status uncertain | garden domain | Hostile | S02 battled Maelrath
+- Maelrath of the Hollow | alive last known | otherworldly domain | Neutral | S02 severed garden hold
 - Cupbearer | alive last known | palace custody | Neutral | S01 binding release claimed, unverified
 - Royal archivist | alive | palace | Neutral | S01 archive copies
-- Senguine Duskmere | alive last known | Sanguivyre | Wary | mentioned only
+- Senguin Duskmere | alive | Palace custody | Wary | S02 confessed, reconciled with sister, sentence pending
+- Prince Drak | alive | Palace guest apartments | Friendly | S02 possessive former lover, unwanted kiss
+- Prince Cobran | alive | Palace | Wary | S02 wife's confession
+- King Follom | alive | Sanguivyre | Neutral | S02 permitted visit
+- Prince Nevyre | deceased | Sanguivyre | Neutral | S02 murder confessed
+- Sylvyris Ashveil | deceased | Sanguivyre | Friendly | S02 flashbacks, died 35 years earlier
+- Virelle | alive | Palace guest apartments | Neutral | S02 Drak consort
+- Amareth | alive | Palace guest apartments | Neutral | S02 Drak consort
