@@ -1,10 +1,10 @@
-- Vaelith Nightborne | alive | Palace | Loyal | S02 chosen exclusive marriage, luncheon
-- Lady Ilyrienne Veyl | alive | Palace | Wary | S02 questioned marriage sincerity
+- Vaelith Nightborne | alive | Palace | Loyal | S03 defending wife
+- Lady Ilyrienne Veyl | alive | Palace | Wary | S03 returned after investigation
 - High celebrant | alive | Chapel of Thorns | Neutral | S01 wedding
-- King Malachar Nightborne | alive | Palace | Friendly | S02 trials
-- Queen Seraphine Nightborne | alive | Palace | Friendly | S02 marriage and protection discussions
-- Lord Veyran Duskmere | alive last known | Duskmere estate | Wary | S01 council
-- Lady Duskmere | alive last known | Palace custody | Hostile | S02 death sentence, execution unconfirmed
+- King Malachar Nightborne | alive | Palace | Friendly | S03 independent investigation
+- Queen Seraphine Nightborne | alive | Palace | Friendly | S03 mentoring Nysil
+- Lord Veyran Duskmere | alive last known | Duskmere estate | Wary | S03 potential witness
+- Lady Duskmere | deceased | Obsidian Kingdom | Hostile | S03 executed during honeymoon
 - Lord Tharion | alive last known | Duskmere estate | Wary | S01 left vault
 - Drastar | alive | Duskmere estate last known | Neutral | S01 arrival
 - Lord Malerk | alive | Duskmere estate last known | Wary | S01 council
@@ -13,12 +13,15 @@
 - Aelthira of the Briar | status uncertain | garden domain | Hostile | S02 battled Maelrath
 - Maelrath of the Hollow | alive last known | otherworldly domain | Neutral | S02 severed garden hold
 - Cupbearer | alive last known | palace custody | Neutral | S01 binding release claimed, unverified
-- Royal archivist | alive | palace | Neutral | S01 archive copies
-- Senguin Duskmere | alive | Palace custody | Wary | S02 confessed, reconciled with sister, sentence pending
-- Prince Drak | alive | Palace guest apartments | Friendly | S02 possessive former lover, unwanted kiss
-- Prince Cobran | alive | Palace | Wary | S02 wife's confession
+- Royal archivist | alive | palace | Neutral | S03 examining evidence
+- Senguin Duskmere | deceased | Sanguivyre | Wary | S03 returned to Sanguivyre and executed
+- Kaelren Duskmere | alive | Palace visiting | Friendly | S03 army officer, 164, elder brother, supporting Nysil
+- Therion Duskmere | alive | Palace visiting | Friendly | S03 diplomat, 149, elder brother, supporting Nysil
+- Prince Drak | alive | Sanguivyre presumed | Friendly | S03 departure not witnessed
+- Prince Cobran | alive | location unconfirmed | Wary | S02 wife's confession
 - King Follom | alive | Sanguivyre | Neutral | S02 permitted visit
 - Prince Nevyre | deceased | Sanguivyre | Neutral | S02 murder confessed
 - Sylvyris Ashveil | deceased | Sanguivyre | Friendly | S02 flashbacks, died 35 years earlier
-- Virelle | alive | Palace guest apartments | Neutral | S02 Drak consort
-- Amareth | alive | Palace guest apartments | Neutral | S02 Drak consort
+- Virelle | alive | location unconfirmed | Neutral | S02 Drak consort
+- Amareth | alive | location unconfirmed | Neutral | S02 Drak consort
+- Viper | alive | Palace | Friendly | S03 black female kitten with green eyes, gift from Vaelith
