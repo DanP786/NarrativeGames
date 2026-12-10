@@ -1,3 +1,6 @@
 # Scene 6 — First married morning
 T83: 14 Frostmonth, Nysil wakes around eleven. Fresh hearth fire, tea, pastries and winter berries on tray. Chambermaid conveys Seraphine's invitation to noon luncheon, Queen instructed not to disturb Nysil's rest. No message from Vaelith.
 T84: Nysil accepts luncheon and slowly prepares herself. Wardrobe unpacked with familiar dark silks available; exact outfit not specified. At quarter to noon chambermaid returns and offers escort to Queen's private winter salon.
+T85: Nysil accepts escort, arrives at Queen's winter salon with enchanted flowering branches and frost-covered rose garden view. Seraphine wears sapphire velvet, welcomes Nysil, asks whether apartments comfortable, offers quieter meal after festivities. Servant pours tea and withdraws.
+T86: Nysil thanks Queen and sits. Seraphine says beastkeeper available this afternoon, conservatory keeper expecting foreign specimens, proposes joint visit tomorrow. Asks if Vaelith arranged Nysil's day.
+T87: Nysil says not that she is aware of. Seraphine says she will arrange introductions, jokes about eccentric beastkeeper and unsuitable six-legged creatures, asks whether Vaelith explained Crown Princess's household, official engagements and privileges. No animal chosen or acquired.
