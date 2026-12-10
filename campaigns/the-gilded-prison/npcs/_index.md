@@ -1,0 +1,15 @@
+- Vaelith Nightborne | alive | palace dinner | Nemesis | S01 opening
+- Ilyrienne Veyl | alive | palace dinner | Wary | S01 opening
+- Lady Duskmere | alive | palace dinner | Hostile | S01 opening
+- King Malachar | alive | palace dinner | Wary | S01 opening
+- Queen Seraphine | alive | palace dinner | Wary | S01 opening
+- Veyran Duskmere | alive | Obsidian | Friendly | background
+- Kaelren Duskmere | alive | unspecified | Friendly | background
+- Therion Duskmere | alive | unspecified | Friendly | background
+- Senguin Duskmere | alive | unspecified | Hostile | background
+- Drak | alive | Sanguivyre | Wary | background
+- Sylvyris Ashveil | deceased | Sanguivyre | Devoted | background
+- Elanthera | alive | unspecified | Neutral | background
+- Veyloria | alive | foreign court | Neutral | background
+- Caelvar Thornwick | alive | Obsidian | Neutral | background
+- Rhaedric Blackmere | alive | Obsidian | Neutral | background

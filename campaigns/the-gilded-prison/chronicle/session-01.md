@@ -1,0 +1,2 @@
+# Session 01
+Opening: evening before wedding, formal betrothal dinner at Obsidian royal palace. Both families represented. Vaelith has arranged Ilyrienne's attendance. Active scene in current-scene.md.

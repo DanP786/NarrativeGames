@@ -1,0 +1,1 @@
+Nysil Duskmere, veteran venomweaver and assassin, is compelled to marry Crown Prince Vaelith Nightborne, who genuinely hates her and loves Ilyrienne. The story opens at the dinner on the eve of their wedding.

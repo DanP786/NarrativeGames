@@ -1,0 +1,1 @@
+Formal dinner attire and personal effects. Other possessions not yet established.

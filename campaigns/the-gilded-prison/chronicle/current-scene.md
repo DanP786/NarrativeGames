@@ -1,0 +1,2 @@
+# Scene 1 — Betrothal dinner (charged)
+Early winter evening, palace private dining hall. Nysil arrives; Ilyrienne occupies the seat beside Vaelith, and Nysil's place is opposite him. Vaelith tells Nysil: “Lady Duskmere. I trust you will forgive the seating arrangements. I have had quite enough of your family deciding who sits beside me.” Awaiting player response. No PC actions assumed.

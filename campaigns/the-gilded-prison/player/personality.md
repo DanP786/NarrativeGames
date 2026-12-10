@@ -1,0 +1,1 @@
+Public reputation: dangerous Duskmere operative, former consort of Drak, poisoner and accomplished entertainer. Reputation varies by observer; accusations are not necessarily true.

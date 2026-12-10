@@ -1,0 +1,3 @@
+- Obsidian royal palace | royal residence and seat of court | opening dinner
+- Duskmere estate | Nysil's family home
+- Sanguivyre | foreign kingdom, Drak's court
