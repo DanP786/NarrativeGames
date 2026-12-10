@@ -1,2 +1,3 @@
 # Scene 4 — Royal wedding
-T24: Near noon, royal chapel entrance. Kaelren escorts Nysil here at her request; Lady Duskmere and attendant with bridal veil accompany. Veyran waits in formal house colours, smiles and says “Oh, Nysil. You look exquisite.” Father to escort her down aisle. Musicians playing inside, guests assembled. Awaiting Nysil response.
+T24: Near noon, royal chapel entrance. Kaelren escorts Nysil here at her request; Lady Duskmere and attendant with bridal veil accompany. Veyran waits in formal house colours, smiles and says “Oh, Nysil. You look exquisite.” Mother lowers veil and reminds Nysil to remember herself; father offers arm.
+T25: Nysil rehearses exaggerated coy upward look intended for Vaelith, mocking mother's instructions. Kaelren disguises laugh as cough, Veyran smiles uncertainly, mother privately reprimands her. Chapel doors begin opening; mother adopts public maternal pride. Father still offering arm, awaiting response.
