@@ -1,3 +1,5 @@
 # Session 01
 ## Scene 1 — Betrothal dinner and escort
 12 Frostmonth, evening. Vaelith seats Ilyrienne beside him and Nysil opposite, dismissing Nysil's gracious response. At dinner he raises Lord Carthen's death (circumstances not yet established) and reveals he invited the widow to tomorrow's wedding; Lady Duskmere orders Nysil to be gracious to her. Seraphine questions Nysil's Sanguivyre correspondence; Malachar orders all her letters, private included, screened by the royal household from tomorrow, and Nysil acknowledges. Queen orders reluctant Vaelith to escort Nysil; in gallery he promises ceremonial privileges but forbids interference with his private affairs or Ilyrienne, explicitly retaining his lover and denying Nysil reciprocal freedom on dynastic and political grounds. Nysil says “I see” and continues walking. He leaves her at guest apartments with two attendants, telling her wedding begins at noon. No disposition shifts.
+## Scene 2 — Eve of the wedding
+Nysil requests bath and wine, then politely dismisses both attendants. She remains in the bath drinking wine long after the water cools. Eventually she goes to bed. Snow falls overnight.

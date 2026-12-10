@@ -1,4 +1,2 @@
-# Scene 2 — Eve of the wedding
-T11: Late evening, guest apartments at Obsidian royal palace. Vaelith has departed towards central wing after telling Nysil to be punctual for noon wedding. Two attendants at entrance; belongings prepared for morning.
-T12: Nysil requests bath and wine. Attendants prepare copper bath with rose oil and red wine in decanter with goblet. Younger attendant asks permission to assist with gown.
-T13: Nysil politely declines assistance and dismisses both attendants for evening, wishing good night. They withdraw and close doors. Nysil alone in apartments, bath and wine ready, fire burning, snow beginning outside. Awaiting next action.
+# Scene 3 — Wedding morning
+T14: 13 Frostmonth, early morning, guest apartments. Snow on rooftops, city bells audible. Lady Duskmere knocks firmly at bedroom door: “Nysil. Open the door. We have a great deal to accomplish this morning.” Awaiting response.

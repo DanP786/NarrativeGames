@@ -1,5 +1,5 @@
-Date: 12 Frostmonth, Year 1 of campaign reckoning
+Date: 13 Frostmonth, Year 1 of campaign reckoning
 Season: early winter
-Time: late evening
+Time: early morning
 Location: Obsidian royal palace, guest apartments
-Upcoming: royal wedding tomorrow at noon; royal screening of Nysil's correspondence begins tomorrow.
+Upcoming: royal wedding today at noon; royal screening of Nysil's correspondence begins today.
