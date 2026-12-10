@@ -1,2 +1,3 @@
 # Scene 2 — Eve of the wedding
-T11: Late evening, guest apartments at Obsidian royal palace. Vaelith has departed towards central wing after telling Nysil to be punctual for noon wedding. Two attendants at entrance; belongings prepared for morning. Awaiting Nysil's next action.
+T11: Late evening, guest apartments at Obsidian royal palace. Vaelith has departed towards central wing after telling Nysil to be punctual for noon wedding. Two attendants at entrance; belongings prepared for morning.
+T12: Nysil requests bath and wine. Attendants prepare copper bath with rose oil and red wine in decanter with goblet. Younger attendant asks permission to assist with gown. Awaiting response.
