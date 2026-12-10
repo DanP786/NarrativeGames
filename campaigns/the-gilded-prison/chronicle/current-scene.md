@@ -1,2 +1,3 @@
 # Scene 3 — Wedding morning
-T14: 13 Frostmonth, early morning, guest apartments. Snow on rooftops, city bells audible. Lady Duskmere knocks firmly at bedroom door: “Nysil. Open the door. We have a great deal to accomplish this morning.” Awaiting response.
+T14: 13 Frostmonth, early morning, guest apartments. Snow on rooftops, city bells audible. Lady Duskmere knocks firmly at bedroom door: “Nysil. Open the door. We have a great deal to accomplish this morning.”
+T15: Nysil drags herself up and opens door. Mother enters with two attendants carrying breakfast, cosmetics and linen; orders curtains drawn and strong tea, criticises wine decanter, dismisses attendants into sitting room. Refers to Vaelith's publicly evident attachment to Ilyrienne at dinner (does not know private gallery exchange), demands Nysil give him no excuse to repudiate her. Awaiting response.
