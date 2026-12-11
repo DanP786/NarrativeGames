@@ -141,3 +141,5 @@ Nysil examines egg using creature expertise, identifies Cinderwyrm: subterranean
 Nysil bluffs merchant, challenges live-egg pricing for supposedly petrified specimen; possible viability remains her knowledge only. Merchant defends rarity, admits no buyers in eleven years, reduces asking price from ninety to sixty gold sovereigns including padded case. Vaelith amused, does not undermine negotiation, unaware of viability. No purchase yet. Await reply.
 
 Nysil smiles at Vaelith and calls him darling. He plays along, pays sixty gold sovereigns for Cinderwyrm egg and padded case, carries it outside. Acquisition for Nysil, paid by Vaelith; possible viability not yet disclosed to him. He teasingly returns endearment and asks why he bought expensive rock. Await reply.
+
+Nysil reveals comparable egg sold/offered for 750 gold during winter festivities and says purchased egg is not petrified. Vaelith delighted and amused at bargain, now aware possible live egg, carries carefully, asks species, size and palace arrangements. Viability not independently confirmed. Growing rapport, no romantic commitment change. Await reply.
