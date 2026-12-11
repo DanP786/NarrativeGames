@@ -121,3 +121,5 @@ Nysil asserts she will forever be in Drak's favour and bonded mates are not ques
 Nysil affectionately jokes Drak has always financed her interests. He laughs, fondly recalls patronage, reiterates prospective dragon and residence arrangements conditional on return, jokes about Zaduss's romantic shortcomings and formal treaty. Await reply.
 
 Nysil asks Drak to take her to bed. Private intimacy fades to black; next morning she is with Drak before eight city outing. Drak recalls promise to return her and offers breakfast or saving appetite for outing. GM-only: qualifying encounter resolved, no conception. Await reply.
+
+Nysil kisses Drak, jokes that is all breakfast she needs, dresses. Drak bids affectionate farewell, hopes for negotiation progress later. Shortly before eight Vaelith arrives outside her apartments in plain travelling clothes without insignia, sword, two discreet plainclothes guards instructed to keep distance. Offers walking into city and arm, asks if ready. No assumption Vaelith knows overnight location. Await reply.
