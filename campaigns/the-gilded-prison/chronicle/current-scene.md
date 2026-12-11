@@ -119,3 +119,5 @@ Nysil proposes finding Zaduss a mate and bonding the female dragon to herself, a
 Nysil asserts she will forever be in Drak's favour and bonded mates are not questioned. Drak appreciates political leverage of Zaduss choosing a mate who bonds with Nysil, anticipates father's and future wife's objections, intends discreet inquiry to dragonkeepers about suitable females. Inquiry not yet sent, no mate or bond guaranteed. Await reply.
 
 Nysil affectionately jokes Drak has always financed her interests. He laughs, fondly recalls patronage, reiterates prospective dragon and residence arrangements conditional on return, jokes about Zaduss's romantic shortcomings and formal treaty. Await reply.
+
+Nysil asks Drak to take her to bed. Private intimacy fades to black; next morning she is with Drak before eight city outing. Drak recalls promise to return her and offers breakfast or saving appetite for outing. GM-only: qualifying encounter resolved, no conception. Await reply.
