@@ -23,3 +23,5 @@ Nysil shakes head when asked whether mother previously tried to kill her. Vaelit
 Nysil says mother expected her to seduce Vaelith, secure succession and continue passing information; she has done none. Vaelith considers failed dynastic ambitions a possible motive, acknowledges expecting seduction and intending to rebuff it, asks whether Nysil intended to bargain for peace or sever maternal influence. Await reply.
 
 Nysil says she hoped to be rid of her mother. Vaelith reconsiders assumption that her desire to return to Drak reflects prior loyalties, acknowledges possible misunderstanding of marriage expectations while retaining security concerns and grief for unborn child. Asks whether cordial relationship, own household and protection without demands for affection or bed would have sufficed. Await reply.
+
+Nysil asks whether Vaelith still blames her for the child. He admits he no longer knows, acknowledges interpreting every defence as deception and leaving her no way to persuade him, and says Carthan disclosure and possible maternal involvement undermine his certainty. No exoneration or identified culprit; his suspicion is no longer conviction. Await reply.
