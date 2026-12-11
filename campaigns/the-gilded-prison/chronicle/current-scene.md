@@ -117,3 +117,5 @@ Nysil conditionally agrees to stay if Drak reconsiders breeding her a blood drag
 Nysil proposes finding Zaduss a mate and bonding the female dragon to herself, anticipating scandal and greater security of position. Drak sees potential political implications, finds idea appealing but cannot guarantee suitable mate or bond. Asks whether she seeks security beside him or independently of his favour. No acquisition, bond or political guarantee established. Await reply.
 
 Nysil asserts she will forever be in Drak's favour and bonded mates are not questioned. Drak appreciates political leverage of Zaduss choosing a mate who bonds with Nysil, anticipates father's and future wife's objections, intends discreet inquiry to dragonkeepers about suitable females. Inquiry not yet sent, no mate or bond guaranteed. Await reply.
+
+Nysil affectionately jokes Drak has always financed her interests. He laughs, fondly recalls patronage, reiterates prospective dragon and residence arrangements conditional on return, jokes about Zaduss's romantic shortcomings and formal treaty. Await reply.
