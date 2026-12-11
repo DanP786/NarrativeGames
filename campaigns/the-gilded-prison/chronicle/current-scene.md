@@ -19,3 +19,5 @@ Nysil confirms Carthan reached the destination she sent him to; beyond that she 
 Nysil argues mother could not know she refused; either anticipated refusal or sent letter to frame her. Vaelith recalls disputed inspection mark, considers poisoning and staged suicide as plausible framing theory, not proof, and asks whether mother previously attempted to kill rather than punish her. Await reply.
 
 Nysil shakes head when asked whether mother previously tried to kill her. Vaelith considers possible loss of influence as motive, asks whether Nysil told mother of intended retirement and whether mother expected commissions to continue after marriage. Await reply.
+
+Nysil says mother expected her to seduce Vaelith, secure succession and continue passing information; she has done none. Vaelith considers failed dynastic ambitions a possible motive, acknowledges expecting seduction and intending to rebuff it, asks whether Nysil intended to bargain for peace or sever maternal influence. Await reply.
