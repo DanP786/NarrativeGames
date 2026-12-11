@@ -59,3 +59,5 @@ Nysil says she does not know and thinks she has lost confidence. Drak acknowledg
 Nysil says staying in bed doing nothing pleased her. Drak responds with affectionate humour but notes reports of withdrawal and poor appetite; recalls her interests, proposes diplomatic business tomorrow morning and lets her choose afternoon activity together, offers quiet companionship tonight. Await reply.
 
 Nysil says she has one thing she would like to do and straddles Drak. He responds playfully and affectionately, kisses her and asks what she has in mind. Await reply.
+
+Nysil giggles and teasingly proposes playing checkers. Drak laughs, agrees, requests board, food and wine from attendant, proposes optional wager and asks what she would want if she won. No wager agreed or game played yet. Await reply.
