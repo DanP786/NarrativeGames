@@ -29,3 +29,5 @@ Nysil asks whether Vaelith still blames her for the child. He admits he no longe
 Nysil stands, wraps arms around herself and turns away. Vaelith acknowledges inequity of asking her to trust him while he remains uncertain of innocence; recalls sickbed confrontation and apologises for treatment that afternoon irrespective of suspicion. Maintains physical distance; no romance or absolution. Await reply.
 
 Nysil says she does not know what to do. Vaelith acknowledges competing coercion, compares her deference to Drak at dinner with her obedience to his own instruction to return to apartments. Offers possibility of being a better ally without promising affection or changing political status, asks whether she would entertain it. Await reply.
+
+Nysil turns, visibly miserable, asks why. Vaelith explains her trust despite his adversarial treatment, admits Drak forced attention, acknowledges neglect and accusation after attack, expresses shame for ignoring cost of marriage to her. Explicitly no sudden fondness. Await reply.
