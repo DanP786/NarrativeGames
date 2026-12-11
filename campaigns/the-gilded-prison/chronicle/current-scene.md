@@ -157,3 +157,5 @@ Nysil explains creatures do not betray in incomprehensible ways, jokes Caorann a
 Nysil explains Drak procured creatures when he saw her delight, none resided with her then; Caorann occupies 80% of bed. Vaelith jokes, acknowledges Drak's familiarity and his own prior resentment without effort to know her, moves bread and butter within reach, asks playfully whether Drak ever refused to accommodate a creature. Await reply.
 
 Nysil says she avoided attachment to creatures belonging to Crown, Drak fickle with consorts, often dismissed all in one evening if one displeased him. Vaelith troubled by temporary privileges, asks whether her position more secure than others and whether she felt secure enough to displease Drak. Stew arrives. Await reply.
+
+Nysil says regularly displeased Drak when he changed evening consort choice to her after she had gone adventuring. Vaelith amused, notes other consorts likely less amused, asks if Drak sent people to retrieve her and what happened on return. Reflects on contrast with her withdrawal and his restrictions. Await reply.
