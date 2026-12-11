@@ -21,3 +21,5 @@ Nysil argues mother could not know she refused; either anticipated refusal or se
 Nysil shakes head when asked whether mother previously tried to kill her. Vaelith considers possible loss of influence as motive, asks whether Nysil told mother of intended retirement and whether mother expected commissions to continue after marriage. Await reply.
 
 Nysil says mother expected her to seduce Vaelith, secure succession and continue passing information; she has done none. Vaelith considers failed dynastic ambitions a possible motive, acknowledges expecting seduction and intending to rebuff it, asks whether Nysil intended to bargain for peace or sever maternal influence. Await reply.
+
+Nysil says she hoped to be rid of her mother. Vaelith reconsiders assumption that her desire to return to Drak reflects prior loyalties, acknowledges possible misunderstanding of marriage expectations while retaining security concerns and grief for unborn child. Asks whether cordial relationship, own household and protection without demands for affection or bed would have sufficed. Await reply.
