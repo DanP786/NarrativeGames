@@ -93,3 +93,5 @@ Nysil politely explains husband might know places worth visiting. Drak accepts w
 Nysil quietly asks Vaelith whether he would really accompany her. He confirms personal attendance, acknowledges past neglect, says tomorrow is for her discovery and asks whether she thought his offer merely prompted by Drak. Private exchange, no assumption others heard. Await reply.
 
 Nysil cautiously asks whether Vaelith only offered because Drak did. Vaelith privately admits initial rivalry partly motivated him, acknowledges neglect and ignorance of her personal interests, expresses curiosity about her and says she may choose Drak without objection or resentment. No sudden romantic attachment established. Await reply.
+
+Nysil raises eyebrows and mischievously smirks, says Vaelith really knows nothing about her. Vaelith concedes with emerging humour, asks if tomorrow should concern him. Drak notices visible smirk, fondly remarks on familiar expression, Fresat chuckles. Vaelith jokes about leaving royal insignia behind for anonymity. Await reply.
