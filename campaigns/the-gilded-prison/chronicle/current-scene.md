@@ -25,3 +25,5 @@ Nysil says mother expected her to seduce Vaelith, secure succession and continue
 Nysil says she hoped to be rid of her mother. Vaelith reconsiders assumption that her desire to return to Drak reflects prior loyalties, acknowledges possible misunderstanding of marriage expectations while retaining security concerns and grief for unborn child. Asks whether cordial relationship, own household and protection without demands for affection or bed would have sufficed. Await reply.
 
 Nysil asks whether Vaelith still blames her for the child. He admits he no longer knows, acknowledges interpreting every defence as deception and leaving her no way to persuade him, and says Carthan disclosure and possible maternal involvement undermine his certainty. No exoneration or identified culprit; his suspicion is no longer conviction. Await reply.
+
+Nysil stands, wraps arms around herself and turns away. Vaelith acknowledges inequity of asking her to trust him while he remains uncertain of innocence; recalls sickbed confrontation and apologises for treatment that afternoon irrespective of suspicion. Maintains physical distance; no romance or absolution. Await reply.
