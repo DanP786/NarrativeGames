@@ -55,3 +55,5 @@ Nysil asks what happens when Drak takes a wife. Drak acknowledges eventual dynas
 Nysil notes Drak did not tire of her for 30 years and came to rescue her after 12 years of silence. Drak affectionately recalls father's refusal to extend service, raven plea and concern while awaiting intelligence; acknowledges other women but says none occupied her place. Asks what troubles her about returning if not doubt of his desire to keep her. No new guarantees or ratification. Await reply.
 
 Nysil says she does not know and thinks she has lost confidence. Drak acknowledges noticing, recalls her former confidence and interests, contrasts recent apologies and injuries, offers affection without requiring entertainment tonight, asks when she last did something purely for pleasure. His possessiveness and political constraints remain unchanged. Await reply.
+
+Nysil says staying in bed doing nothing pleased her. Drak responds with affectionate humour but notes reports of withdrawal and poor appetite; recalls her interests, proposes diplomatic business tomorrow morning and lets her choose afternoon activity together, offers quiet companionship tonight. Await reply.
