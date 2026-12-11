@@ -27,3 +27,5 @@ Nysil says she hoped to be rid of her mother. Vaelith reconsiders assumption tha
 Nysil asks whether Vaelith still blames her for the child. He admits he no longer knows, acknowledges interpreting every defence as deception and leaving her no way to persuade him, and says Carthan disclosure and possible maternal involvement undermine his certainty. No exoneration or identified culprit; his suspicion is no longer conviction. Await reply.
 
 Nysil stands, wraps arms around herself and turns away. Vaelith acknowledges inequity of asking her to trust him while he remains uncertain of innocence; recalls sickbed confrontation and apologises for treatment that afternoon irrespective of suspicion. Maintains physical distance; no romance or absolution. Await reply.
+
+Nysil says she does not know what to do. Vaelith acknowledges competing coercion, compares her deference to Drak at dinner with her obedience to his own instruction to return to apartments. Offers possibility of being a better ally without promising affection or changing political status, asks whether she would entertain it. Await reply.
