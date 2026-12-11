@@ -47,3 +47,5 @@ Nysil tells Drak Vaelith decided he has been a terrible husband now Drak arrived
 Nysil puts legs over Drak's lap, says Vaelith asked what she wanted to stay and she told him she didn't want everything from him (preserve wording). Drak pleased, affectionate, recalls her deference as consort, asks whether Vaelith offered departure or sought terms for keeping her. Await reply.
 
 Nysil shakes head, says Vaelith doesn't trust her to leave. Drak criticises husband's position, notes father's ratification still uncertain, reiterates intent to retrieve her, invites her to stay overnight and asks whether Vaelith issued another sleeping-location instruction. No new political permission established. Await reply.
+
+Nysil embraces Drak and asks how she would be received if returning. Drak predicts his own welcome, father's political scrutiny and mixed court gossip; proposes apartments in his residence, companions accommodated, attendants, allowance and restored consort status. These are Drak's intentions, not ratified arrangements; no marriage promise or release established. Asks whose reception concerns her. Await reply.
