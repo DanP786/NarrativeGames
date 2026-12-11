@@ -89,3 +89,5 @@ Nysil says she would like to see capital. Malachar authorises a visit with discr
 Nysil cautiously looks between princes and asks Vaelith how often he visits city. He says several times monthly mostly Crown business, knows city well, recalls old riverside quarter and offers informal outing without fixed itinerary or obligation to spend entire day together. Drak's smile diminishes but he verbally permits preference for husband's company, watches her. No choice made. Await reply.
 
 Nysil politely explains husband might know places worth visiting. Drak accepts without public challenge, warmth recedes, resumes discussion with Fresat. Vaelith and Seraphine interpret as choosing Vaelith's company tomorrow; informal visit with previously authorised discreet escort, no general restriction changes. Vaelith asks whether early departure and breakfast in city suit her. Await reply.
+
+Nysil quietly asks Vaelith whether he would really accompany her. He confirms personal attendance, acknowledges past neglect, says tomorrow is for her discovery and asks whether she thought his offer merely prompted by Drak. Private exchange, no assumption others heard. Await reply.
