@@ -43,3 +43,5 @@ Nysil dismisses Vaelith with 'Do what you like Vaelith'. He says goodnight and l
 Nysil goes to Drak's guest apartments after Vaelith leaves. Guards admit her; Drak dismisses Fresat from document discussion, greets her affectionately, notices apparent distress, asks whether husband upset her and what happened. Drak does not know Carthan secret or private conversation contents. Await reply.
 
 Nysil tells Drak Vaelith decided he has been a terrible husband now Drak arrived. Drak derides timing, asks whether concrete concessions offered or merely regret, offers wine and asks possessively whether Vaelith persuaded her to reconsider returning to Sanguivyre. No knowledge of Carthan or undisclosed conversation details. Await reply.
+
+Nysil puts legs over Drak's lap, says Vaelith asked what she wanted to stay and she told him she didn't want everything from him (preserve wording). Drak pleased, affectionate, recalls her deference as consort, asks whether Vaelith offered departure or sought terms for keeping her. Await reply.
