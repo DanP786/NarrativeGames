@@ -45,3 +45,5 @@ Nysil goes to Drak's guest apartments after Vaelith leaves. Guards admit her; Dr
 Nysil tells Drak Vaelith decided he has been a terrible husband now Drak arrived. Drak derides timing, asks whether concrete concessions offered or merely regret, offers wine and asks possessively whether Vaelith persuaded her to reconsider returning to Sanguivyre. No knowledge of Carthan or undisclosed conversation details. Await reply.
 
 Nysil puts legs over Drak's lap, says Vaelith asked what she wanted to stay and she told him she didn't want everything from him (preserve wording). Drak pleased, affectionate, recalls her deference as consort, asks whether Vaelith offered departure or sought terms for keeping her. Await reply.
+
+Nysil shakes head, says Vaelith doesn't trust her to leave. Drak criticises husband's position, notes father's ratification still uncertain, reiterates intent to retrieve her, invites her to stay overnight and asks whether Vaelith issued another sleeping-location instruction. No new political permission established. Await reply.
