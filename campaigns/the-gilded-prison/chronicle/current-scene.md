@@ -65,3 +65,5 @@ Nysil giggles and teasingly proposes playing checkers. Drak laughs, agrees, requ
 Nysil giggles and jokingly suggests checkers; Drak recognises the joke, responds with mock indignation and affection, asks her to stay tonight. No agreement to stay yet. Await reply.
 
 Nysil lowers dress straps and kisses Drak; he reciprocates affectionately and invites her to spend the evening privately. No further events or overnight stay established. Await reply.
+
+Next morning, private NPC cutaway: Vaelith visits Malachar before diplomatic engagements. Reports relinquishing demand for unrestricted apartment access, asks review of movement/correspondence restrictions, admits no longer certain of Nysil's guilt, distinguishes protection from confinement. Not consenting to dissolution. Malachar agrees to consult Seraphine and guard captain on individual restrictions, none yet lifted. Vaelith does not disclose Carthan or escape network. Nysil has no automatic knowledge of audience. Overnight events and sleeping location not explicitly established. Await player direction.
