@@ -1,15 +1,16 @@
-- Vaelith Nightborne | alive | palace dinner | Nemesis | S01 opening
-- Ilyrienne Veyl | alive | palace dinner | Wary | S01 opening
-- Lady Duskmere | alive | palace dinner | Hostile | S01 opening
-- King Malachar | alive | palace dinner | Wary | S01 opening
-- Queen Seraphine | alive | palace dinner | Wary | S01 opening
+- Vaelith Nightborne | alive | Obsidian palace, private conversation | Hostile, reconsidering | S01 current
+- Ilyrienne Veyl | alive | Obsidian palace | Wary, sympathetic | S01 recent
+- Lady Duskmere | alive | barred from palace, whereabouts unconfirmed | Hostile | S01 recent
+- King Malachar | alive | Obsidian palace | Wary, considering protection | S01 recent
+- Queen Seraphine | alive | Obsidian palace | Supportive | S01 recent
 - Veyran Duskmere | alive | Obsidian | Friendly | background
 - Kaelren Duskmere | alive | unspecified | Friendly | background
 - Therion Duskmere | alive | unspecified | Friendly | background
 - Senguin Duskmere | alive | unspecified | Hostile | background
-- Drak | alive | Sanguivyre | Wary | background
+- Drak | alive | Obsidian palace diplomatic guest, last confirmed | Affectionate, possessive | S01 recent
 - Sylvyris Ashveil | deceased | Sanguivyre | Devoted | background
 - Elanthera | alive | unspecified | Neutral | background
 - Veyloria | alive | foreign court | Neutral | background
 - Caelvar Thornwick | alive | Obsidian | Neutral | background
 - Rhaedric Blackmere | alive | Obsidian | Neutral | background
+- Carthan | reached escape destination per Nysil; subsequent status unknown | undisclosed | unknown | S01 private disclosure
