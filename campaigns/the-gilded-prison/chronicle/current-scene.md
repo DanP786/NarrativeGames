@@ -61,3 +61,5 @@ Nysil says staying in bed doing nothing pleased her. Drak responds with affectio
 Nysil says she has one thing she would like to do and straddles Drak. He responds playfully and affectionately, kisses her and asks what she has in mind. Await reply.
 
 Nysil giggles and teasingly proposes playing checkers. Drak laughs, agrees, requests board, food and wine from attendant, proposes optional wager and asks what she would want if she won. No wager agreed or game played yet. Await reply.
+
+Nysil giggles and jokingly suggests checkers; Drak recognises the joke, responds with mock indignation and affection, asks her to stay tonight. No agreement to stay yet. Await reply.
