@@ -145,3 +145,5 @@ Nysil smiles at Vaelith and calls him darling. He plays along, pays sixty gold s
 Nysil reveals comparable egg sold/offered for 750 gold during winter festivities and says purchased egg is not petrified. Vaelith delighted and amused at bargain, now aware possible live egg, carries carefully, asks species, size and palace arrangements. Viability not independently confirmed. Growing rapport, no romantic commitment change. Await reply.
 
 Nysil reveals Cinderwyrm egg intended for Vaelith, not herself. Ownership intended Vaelith, who paid sixty gold and carries case. He is surprised, delighted, inexperienced raising eggs, suggests Nysil could instruct him, asks if planned from recognition and jokes about telling mother. No bond or hatch established. Await reply.
+
+Nysil reassures Vaelith Cinderwyrm grows no larger than hunting dog, suggests tell mother excited about companion. Vaelith relieved and enthusiastic, asks about recognition at hatching and magical bond, recalls childhood hunting dog largely raised by royal kennels, wishes to raise creature personally and asks Nysil to teach him. No incubation or bond established. Await reply.
