@@ -57,3 +57,5 @@ Nysil notes Drak did not tire of her for 30 years and came to rescue her after 1
 Nysil says she does not know and thinks she has lost confidence. Drak acknowledges noticing, recalls her former confidence and interests, contrasts recent apologies and injuries, offers affection without requiring entertainment tonight, asks when she last did something purely for pleasure. His possessiveness and political constraints remain unchanged. Await reply.
 
 Nysil says staying in bed doing nothing pleased her. Drak responds with affectionate humour but notes reports of withdrawal and poor appetite; recalls her interests, proposes diplomatic business tomorrow morning and lets her choose afternoon activity together, offers quiet companionship tonight. Await reply.
+
+Nysil says she has one thing she would like to do and straddles Drak. He responds playfully and affectionately, kisses her and asks what she has in mind. Await reply.
