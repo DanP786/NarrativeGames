@@ -201,3 +201,5 @@ Nysil reports Ilyrienne expected possible supper arrangement with Vaelith, Nysil
 Nysil playfully invites Drak to follow her, he accepts, kisses her and they retire privately; fade to black. GM-only: qualifying intimate encounter, apply existing pregnancy rule only if not already pregnant; hidden d100=8. If eligible and roll=1, conception established, track naturally without immediate symptoms or NPC knowledge. Evening remains private.
 
 OOC player authorises retrospective reconciliation of five intimate evenings total with Drak. Two already resolved (pre-outing night and latest evening); retain their original outcomes. Three additional evening checks, GM-only d100 in chronological order among missing evenings: 76, 90, 7. Resolve all five in chronological order, first eligible 1 establishes conception, subsequent checks void if pregnant. Exact dates not established; anchor to relative evenings, reveal only naturally through symptoms. No duplicate rolls.
+
+OOC player explicitly requests reroll of first previously resolved encounter (pre-outing night). Replacement d100=13. Supersedes original outcome; no conception; other recorded outcomes unchanged.
