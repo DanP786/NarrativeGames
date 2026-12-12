@@ -205,3 +205,5 @@ OOC player authorises retrospective reconciliation of five intimate evenings tot
 OOC player explicitly requests reroll of first previously resolved encounter (pre-outing night). Replacement d100=13. Supersedes original outcome; no conception; other recorded outcomes unchanged.
 
 Next morning Nysil wakes in Drak's bed, affectionate greeting, breakfast being prepared. Drak plans Fresat marriage law inquiry and discreet dragonkeeper inquiry regarding Zaduss, diplomatic meeting with Malachar; neither inquiry yet confirmed sent. Asks Nysil plans today and offers companionship after obligations. No new qualifying encounter. Await reply.
+
+Nysil asks whether Drak would like her to wait here. Drak warmly agrees, expects negotiations until luncheon or longer, offers attendants and suggests Caorann be brought, guards may identify her as his guest. No change to Crown restrictions, no companion moved yet. Offers breakfast together before meeting. Await reply.
