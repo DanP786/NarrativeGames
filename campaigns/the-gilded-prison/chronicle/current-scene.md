@@ -523,3 +523,5 @@ Nysil genuinely smiles says has list, rather journal. Vaelith intrigued asks if 
 Nysil teases perfectly capable restraint Prince Vaelith. He jokes about city dragon egg bargain and hypothetical creature size/danger travel rules, calls her terrible influence affectionately. Rules are playful not actual restrictions. Still together library alcove. Await reply.
 
 Nysil teases his life would never be mundane. Vaelith fondly regrets avoiding her, luncheon bells approach, invites her to bring journal to study this afternoon to consult maps and make hypothetical plans. No acceptance yet, Drak luncheon message still pending delivery. Await reply.
+
+Nysil accepts afternoon journal invitation and supper three tonight. Vaelith delighted, says Ilyrienne suggested invitation (consistent joint prior agreement), plans maps. They emerge alcove, attendant delivers Drak luncheon request. Vaelith restrained, invites her study after finished, kisses knuckles (not lips), releases hand. Attendant waits, Nysil has not yet responded to Drak request or departed. Await action.
