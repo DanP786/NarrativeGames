@@ -515,3 +515,5 @@ Nysil smiles without happiness, opens book in Vaelith lap and moves into his sid
 Nysil curls beside Vaelith advises normal dragon husbandry scaled down heat and minerals for smaller dragons. He accepts her expertise, no incubation changes, jokes inviting her for every hatchling milestone, asks about Miphoss hatching while holding her. Await reply.
 
 Nysil says always exciting sharing life with something new. Vaelith appreciates distinction between sharing and possessing, reflects on inherited responsibilities and choosing to nurture creature, expresses interest in other things she could introduce him to, jokes making adventurer of him. Remains holding her in alcove. Await reply.
+
+Nysil says would love discover new things with Vaelith. He mentions northern ruins reputed pre-kingdom chambers and eastern mountain lake reputed moonlit glow, suggests future excursion somewhere neither visited, just two discovering together. Aspirational only, no permission or itinerary established. Remain in library alcove.
