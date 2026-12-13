@@ -511,3 +511,5 @@ Nysil looks at lips parted, nods to wanting love/full marriage, visibly nervous 
 Nysil sad smile nods 'of course'. Vaelith notices disappointment, acknowledges cannot undo twenty years loving Ilyrienne, explicitly admits feelings for Nysil no longer entirely friendship, uncertain meaning, takes both hands and asks to stay longer. No love declaration, kiss, exclusivity or triad agreement. Await reply.
 
 Nysil smiles without happiness, opens book in Vaelith lap and moves into his side. He puts arm around shoulders, discusses possible trace mineral absorption (book theory not established husbandry), reads aloud several minutes, rests cheek atop head, says glad she is staying. Notices sadness, no kiss or new promises. Await next action.
+
+Nysil curls beside Vaelith advises normal dragon husbandry scaled down heat and minerals for smaller dragons. He accepts her expertise, no incubation changes, jokes inviting her for every hatchling milestone, asks about Miphoss hatching while holding her. Await reply.
