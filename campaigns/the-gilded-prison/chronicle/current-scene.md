@@ -539,3 +539,5 @@ Nysil tells Drak plans letters in apartments and supper invited by Ilyrienne wit
 Nysil confirms correspondence not approved, assures wouldn't deprive Drak of her, squeezes hand. Drak affectionate possessive response, intends raise correspondence with Malachar, expects return after supper, amused Ilyrienne fondness asks what Nysil has done. No overnight yet or roll. Await reply.
 
 Nysil boasts makes women want to be her or be with her, straddles Drak at luncheon. He laughs affectionately, holds waist, kisses cheek, recalls consorts envy/adoration, amused Ilyrienne invitation, asks whether Vaelith enjoys watching or resents competition for mistress attention. No new intimate encounter or overnight established. Await reply.
+
+Nysil says shall find out tonight. Drak amused expects account after supper, jokes not break hearts or give Vaelith emotional objection, kisses forehead, says his loss my gain. Remain at luncheon, no overnight or roll.
