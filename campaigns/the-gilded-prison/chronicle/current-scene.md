@@ -517,3 +517,5 @@ Nysil curls beside Vaelith advises normal dragon husbandry scaled down heat and 
 Nysil says always exciting sharing life with something new. Vaelith appreciates distinction between sharing and possessing, reflects on inherited responsibilities and choosing to nurture creature, expresses interest in other things she could introduce him to, jokes making adventurer of him. Remains holding her in alcove. Await reply.
 
 Nysil says would love discover new things with Vaelith. He mentions northern ruins reputed pre-kingdom chambers and eastern mountain lake reputed moonlit glow, suggests future excursion somewhere neither visited, just two discovering together. Aspirational only, no permission or itinerary established. Remain in library alcove.
+
+Nysil genuinely smiles says has list, rather journal. Vaelith intrigued asks if destinations, extent, requests see if willing, suggests choosing first adventure together and persuading father to permit fortnight away, jokes bringing home creature with teeth. No journal contents revealed, travel not approved. Await reply.
