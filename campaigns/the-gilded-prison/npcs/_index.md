@@ -1,5 +1,5 @@
-- Vaelith Nightborne | alive | Obsidian palace, private conversation | Hostile, reconsidering | S01 current
-- Ilyrienne Veyl | alive | Obsidian palace | Wary, sympathetic | S01 recent
+- Vaelith Nightborne | alive | Obsidian palace, study with Nysil | Affectionate, emerging romantic attraction | S01 closing
+- Ilyrienne Veyl | alive | Obsidian palace | Fond, conflicted about sharing Vaelith | S01 recent
 - Lady Duskmere | alive | barred from palace, whereabouts unconfirmed | Hostile | S01 recent
 - King Malachar | alive | Obsidian palace | Wary, considering protection | S01 recent
 - Queen Seraphine | alive | Obsidian palace | Supportive | S01 recent
