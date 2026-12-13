@@ -503,3 +503,5 @@ Nysil laughs tells Vaelith Drak wished her petition King for dissolution. Vaelit
 Nysil tells Vaelith she told King wanted stay in marriage. Vaelith delighted, distinguishes earlier private preference from telling father, holds hand, asks what she imagines married life looking like beyond friendship companionship freedoms, wants know hopes. He knows her account only, not King's confidential questions or granted delay unless told. No romantic commitment or change in Ilyrienne relationship. Await reply.
 
 Nysil smiles tilts head says afraid to tell Vaelith. He gently asks if afraid response, acknowledges precedent, invites honest wishes without filtering for his or Ilyrienne's approval, promises listen not necessarily grant. Holds hand. Await reply.
+
+Nysil tells Vaelith 'I want you'. He admits looking forward to seeing her, thinking of sharing interesting things, wondering when she returns, wanting to kiss her more than once. Does not kiss or promise love, asks whether she wants his love and husband in every sense. Ilyrienne absent unaware, existing relationship unchanged. Await reply.
