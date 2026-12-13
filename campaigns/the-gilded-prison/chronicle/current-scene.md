@@ -529,3 +529,5 @@ Nysil accepts afternoon journal invitation and supper three tonight. Vaelith del
 Nysil saunters into Drak apartments for luncheon. Drak affectionate greeting kiss, notes expected her immediately after audience, Fresat reports no communicated decision yet. Luncheon laid, Drak asks how King received request, believes she advocated dissolution per prior agreement; unaware actual audience contents, library disclosures, supper plans. Await reply.
 
 Nysil tells Drak told King how felt, King will consider but needs time. Drak dissatisfied delay, assumes prior dissolution agenda, asks if King tried persuade reconsider or offer privileges, suspects Vaelith recent attentiveness complicates, asks precisely what she requested for Fresat strategy. Actual private audience contents remain unknown to Drak. Await reply.
+
+Nysil says asked King nothing, no interest negotiating freedom entitled to. Drak approves sentiment but distinguishes liberties from dissolution, asks explicitly whether she made clear still wishes return with him. No knowledge of her true audience disclosures. Await reply.
