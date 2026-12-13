@@ -525,3 +525,5 @@ Nysil teases perfectly capable restraint Prince Vaelith. He jokes about city dra
 Nysil teases his life would never be mundane. Vaelith fondly regrets avoiding her, luncheon bells approach, invites her to bring journal to study this afternoon to consult maps and make hypothetical plans. No acceptance yet, Drak luncheon message still pending delivery. Await reply.
 
 Nysil accepts afternoon journal invitation and supper three tonight. Vaelith delighted, says Ilyrienne suggested invitation (consistent joint prior agreement), plans maps. They emerge alcove, attendant delivers Drak luncheon request. Vaelith restrained, invites her study after finished, kisses knuckles (not lips), releases hand. Attendant waits, Nysil has not yet responded to Drak request or departed. Await action.
+
+Nysil saunters into Drak apartments for luncheon. Drak affectionate greeting kiss, notes expected her immediately after audience, Fresat reports no communicated decision yet. Luncheon laid, Drak asks how King received request, believes she advocated dissolution per prior agreement; unaware actual audience contents, library disclosures, supper plans. Await reply.
