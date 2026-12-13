@@ -537,3 +537,5 @@ Nysil says makes wishes very clear my love, leans over. Drak interprets as reass
 Nysil tells Drak plans letters in apartments and supper invited by Ilyrienne with Vaelith, has time for Drak. Does not mention study journal plans. Drak amused, accepts supper and correspondence, asks return afterwards, wants wake beside her, asks if correspondence restrictions lifted. No overnight yet, no roll. Await reply.
 
 Nysil confirms correspondence not approved, assures wouldn't deprive Drak of her, squeezes hand. Drak affectionate possessive response, intends raise correspondence with Malachar, expects return after supper, amused Ilyrienne fondness asks what Nysil has done. No overnight yet or roll. Await reply.
+
+Nysil boasts makes women want to be her or be with her, straddles Drak at luncheon. He laughs affectionately, holds waist, kisses cheek, recalls consorts envy/adoration, amused Ilyrienne invitation, asks whether Vaelith enjoys watching or resents competition for mistress attention. No new intimate encounter or overnight established. Await reply.
