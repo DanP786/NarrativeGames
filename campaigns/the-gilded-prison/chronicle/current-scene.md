@@ -513,3 +513,5 @@ Nysil sad smile nods 'of course'. Vaelith notices disappointment, acknowledges c
 Nysil smiles without happiness, opens book in Vaelith lap and moves into his side. He puts arm around shoulders, discusses possible trace mineral absorption (book theory not established husbandry), reads aloud several minutes, rests cheek atop head, says glad she is staying. Notices sadness, no kiss or new promises. Await next action.
 
 Nysil curls beside Vaelith advises normal dragon husbandry scaled down heat and minerals for smaller dragons. He accepts her expertise, no incubation changes, jokes inviting her for every hatchling milestone, asks about Miphoss hatching while holding her. Await reply.
+
+Nysil says always exciting sharing life with something new. Vaelith appreciates distinction between sharing and possessing, reflects on inherited responsibilities and choosing to nurture creature, expresses interest in other things she could introduce him to, jokes making adventurer of him. Remains holding her in alcove. Await reply.
