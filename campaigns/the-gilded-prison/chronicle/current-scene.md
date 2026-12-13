@@ -535,3 +535,5 @@ Nysil says asked King nothing, no interest negotiating freedom entitled to. Drak
 Nysil says makes wishes very clear my love, leans over. Drak interprets as reassurance of return, kisses her, intends Fresat handle delay, reports instruction for dragonkeepers continue Vharassa observations and comprehensive report, offers her review, asks afternoon plans. Actual wishes remain undisclosed to him. Await reply.
 
 Nysil tells Drak plans letters in apartments and supper invited by Ilyrienne with Vaelith, has time for Drak. Does not mention study journal plans. Drak amused, accepts supper and correspondence, asks return afterwards, wants wake beside her, asks if correspondence restrictions lifted. No overnight yet, no roll. Await reply.
+
+Nysil confirms correspondence not approved, assures wouldn't deprive Drak of her, squeezes hand. Drak affectionate possessive response, intends raise correspondence with Malachar, expects return after supper, amused Ilyrienne fondness asks what Nysil has done. No overnight yet or roll. Await reply.
