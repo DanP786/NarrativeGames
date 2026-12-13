@@ -531,3 +531,5 @@ Nysil saunters into Drak apartments for luncheon. Drak affectionate greeting kis
 Nysil tells Drak told King how felt, King will consider but needs time. Drak dissatisfied delay, assumes prior dissolution agenda, asks if King tried persuade reconsider or offer privileges, suspects Vaelith recent attentiveness complicates, asks precisely what she requested for Fresat strategy. Actual private audience contents remain unknown to Drak. Await reply.
 
 Nysil says asked King nothing, no interest negotiating freedom entitled to. Drak approves sentiment but distinguishes liberties from dissolution, asks explicitly whether she made clear still wishes return with him. No knowledge of her true audience disclosures. Await reply.
+
+Nysil says makes wishes very clear my love, leans over. Drak interprets as reassurance of return, kisses her, intends Fresat handle delay, reports instruction for dragonkeepers continue Vharassa observations and comprehensive report, offers her review, asks afternoon plans. Actual wishes remain undisclosed to him. Await reply.
