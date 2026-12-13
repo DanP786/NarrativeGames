@@ -521,3 +521,5 @@ Nysil says would love discover new things with Vaelith. He mentions northern rui
 Nysil genuinely smiles says has list, rather journal. Vaelith intrigued asks if destinations, extent, requests see if willing, suggests choosing first adventure together and persuading father to permit fortnight away, jokes bringing home creature with teeth. No journal contents revealed, travel not approved. Await reply.
 
 Nysil teases perfectly capable restraint Prince Vaelith. He jokes about city dragon egg bargain and hypothetical creature size/danger travel rules, calls her terrible influence affectionately. Rules are playful not actual restrictions. Still together library alcove. Await reply.
+
+Nysil teases his life would never be mundane. Vaelith fondly regrets avoiding her, luncheon bells approach, invites her to bring journal to study this afternoon to consult maps and make hypothetical plans. No acceptance yet, Drak luncheon message still pending delivery. Await reply.
