@@ -541,3 +541,5 @@ Nysil confirms correspondence not approved, assures wouldn't deprive Drak of her
 Nysil boasts makes women want to be her or be with her, straddles Drak at luncheon. He laughs affectionately, holds waist, kisses cheek, recalls consorts envy/adoration, amused Ilyrienne invitation, asks whether Vaelith enjoys watching or resents competition for mistress attention. No new intimate encounter or overnight established. Await reply.
 
 Nysil says shall find out tonight. Drak amused expects account after supper, jokes not break hearts or give Vaelith emotional objection, kisses forehead, says his loss my gain. Remain at luncheon, no overnight or roll.
+
+OOC confirmed Vaelith intends private discussion with Ilyrienne after luncheon before journal visit, about Nysil choosing marriage, emerging romantic feelings and near kiss. Discussion not yet played; preserve Nysil confidential disclosures and Ilyrienne agency. No agreement established.
