@@ -519,3 +519,5 @@ Nysil says always exciting sharing life with something new. Vaelith appreciates 
 Nysil says would love discover new things with Vaelith. He mentions northern ruins reputed pre-kingdom chambers and eastern mountain lake reputed moonlit glow, suggests future excursion somewhere neither visited, just two discovering together. Aspirational only, no permission or itinerary established. Remain in library alcove.
 
 Nysil genuinely smiles says has list, rather journal. Vaelith intrigued asks if destinations, extent, requests see if willing, suggests choosing first adventure together and persuading father to permit fortnight away, jokes bringing home creature with teeth. No journal contents revealed, travel not approved. Await reply.
+
+Nysil teases perfectly capable restraint Prince Vaelith. He jokes about city dragon egg bargain and hypothetical creature size/danger travel rules, calls her terrible influence affectionately. Rules are playful not actual restrictions. Still together library alcove. Await reply.
