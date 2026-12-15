@@ -1,6 +1,5 @@
-Date: late winter; exact date pending reconciliation
-Season: winter
-Time: afternoon, after luncheon
-Location: Obsidian royal palace, Vaelith's study
-Current: Nysil and Vaelith embracing after first voluntary romantic kiss.
-Upcoming: supper with Ilyrienne and Vaelith tonight; Drak expects Nysil afterwards; Crown household proposals and dissolution negotiations pending; poisoning/attack investigation unresolved.
+Date: exact date unresolved; approximately fortnight plus several days after previous save
+Time: expedition day 2, late morning/early afternoon
+Location: astronomer's tower, northern ridge
+Current: Nysil and Vaelith upstairs; soldiers approaching, bandits restrained below.
+Upcoming: handover, village honey cakes, remaining expedition, return to palace.

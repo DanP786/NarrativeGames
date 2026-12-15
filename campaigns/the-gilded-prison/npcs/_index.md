@@ -14,3 +14,7 @@
 - Caelvar Thornwick | alive | Obsidian | Neutral | background
 - Rhaedric Blackmere | alive | Obsidian | Neutral | background
 - Carthan | reached escape destination per Nysil; subsequent status unknown | undisclosed | unknown | S01 private disclosure
+
+
+## Current NPC updates
+Vaelith: openly in love with Nysil, still loves Ilyrienne; at tower. Ilyrienne: palace, fond of Nysil but distressed by loss of exclusivity. Drak: returned toward Sanguivyre, farewell completed, no contest; past torture of Sylvyris known privately to Nysil and Vaelith. Malachar/Seraphine: dissolution withdrawn, independent investigation under Queen. Raska and thirteen other bandits restrained at tower; Fen released; archer alive.

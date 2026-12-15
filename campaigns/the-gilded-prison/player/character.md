@@ -3,3 +3,7 @@
 
 ## Latest current state (supersedes earlier current-state wording)
 Following the attack and Drak's arrival, Nysil disclosed her secret rescue network to Vaelith, who promised discretion and gradually reconsidered his hostility. He relinquished his demand for unrestricted access to her apartments and submitted household and independence proposals, still awaiting Crown approval. Shared interests in creatures, dragon husbandry and exploration fostered genuine companionship. Nysil privately told Malachar she wanted Vaelith's affection and accepted time to decide her future; Drak remains unaware of her true preference to stay married. Vaelith admitted attraction in the library but withheld a kiss pending discussion with Ilyrienne. Ilyrienne subsequently agreed not to forbid a kiss, without agreeing to broader romantic arrangements. In his study Nysil shared her adventure journal, including Sareth Falls; they exchanged their first voluntary romantic kisses and embraced. Supper with Ilyrienne remains pending. No consummation, new conception opportunity, declaration of love, dissolution or travel approval occurred in the final scene.
+
+
+## Current state — supersedes prior entries
+Nysil remains married to Vaelith by choice, consummated, mutually declared love. Drak departed; dissolution withdrawn. Not pregnant (31 negative rolls). Companions Caorann and Miphoss. Currently expedition day 2, astronomer's tower. See world/narrative.md continuation.
