@@ -7,3 +7,6 @@ Will: political retaliation, cold cruelty, surveillance, humiliation. Won't: fak
 ## Disposition (GM-only)
 Trust 2/100; Affection 0/100; Respect 25/100; Loyalty 0/100; Suspicion 96/100; Resentment 98/100.
 Relationship: Nemesis. Genuine hatred, no hidden attraction. Blames Nysil for stolen marriage, death of military companion, political humiliation, Duskmere blackmail; suspects foreign allegiance and espionage. Not all suspicions verified. History: forced betrothal, no prior campaign events. Knowledge: knows public career and allegations; does not know private trauma unless learned. Ilyrienne is established beloved, parents loved but father has overridden his choice.
+
+## Current canon day32 (supersedes older status)
+Exclusive devoted marriage to Nysil, ended Ilyrienne romance; proposal accepted day9. Goldenfeld day32. Affectionate, territorial, respects independence; regrets cruelty, shared journal. Knows Sylvyris death, Carthan rescue, fertility consultation; unaware pregnancy, depleted funds, reunion arrangements.

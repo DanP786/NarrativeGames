@@ -1,3 +1,25 @@
+# Current profiles
+- [vaelith-nightborne](vaelith-nightborne.md)
+- [ilyrienne-veyl](ilyrienne-veyl.md)
+- [lady-duskmere](lady-duskmere.md)
+- [king-malachar](king-malachar.md)
+- [queen-seraphine](queen-seraphine.md)
+- [drak](drak.md)
+- [sylvyris-ashveil](sylvyris-ashveil.md)
+- [carthan](carthan.md)
+- [lord-aedran](lord-aedran.md)
+- [prince-aurevian](prince-aurevian.md)
+- [master-aldren](master-aldren.md)
+- [mistress-elowen](mistress-elowen.md)
+- [mistress-aveline](mistress-aveline.md)
+- [king-fallow](king-fallow.md)
+- [senboune](senboune.md)
+- [aurelian](aurelian.md)
+- [miphoss](miphoss.md)
+- [vharos](vharos.md)
+- [caorann](caorann.md)
+
+## Historical index
 - Vaelith Nightborne | alive | Obsidian palace, study with Nysil | Affectionate, emerging romantic attraction | S01 closing
 - Ilyrienne Veyl | alive | Obsidian palace | Fond, conflicted about sharing Vaelith | S01 recent
 - Lady Duskmere | alive | barred from palace, whereabouts unconfirmed | Hostile | S01 recent
